@@ -1,0 +1,105 @@
+.eco-product main {
+  padding-block: clamp(2rem, 6vw, 5rem);
+}
+
+.eco-product h1 {
+  font-size: clamp(2.25rem, 8vw, 4.75rem);
+  line-height: 1.05;
+  margin: 0 0 1rem;
+  overflow-wrap: anywhere;
+}
+
+.eco-product nav {
+  flex-wrap: wrap;
+}
+
+.eco-product .brand-mark img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.eco-product .product-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.eco-product .product-copy {
+  max-width: 65ch;
+}
+
+.eco-product .product-hero + .product-copy {
+  margin-top: 2.75rem;
+}
+
+.eco-product main p {
+  line-height: 1.65;
+}
+
+.eco-product .funds-example {
+  border: 1px solid #c5d2e5;
+  border-radius: .875rem;
+  background: #f0f4fa;
+  color: #142b49;
+  padding: clamp(1rem, 4vw, 1.75rem);
+}
+
+.eco-product .funds-example h2 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.eco-product .funds-example dl {
+  margin-bottom: 0;
+}
+
+.eco-product .funds-example dl div {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  padding-block: .5rem;
+}
+
+.eco-product .funds-example dl div:last-child {
+  border-top: 1px solid #c5d2e5;
+  margin-top: .25rem;
+  padding-top: .75rem;
+  font-weight: 700;
+}
+
+.eco-product .funds-example dd {
+  margin: 0;
+}
+
+.eco-product a:focus-visible {
+  outline: 2px solid #1d459b;
+  outline-offset: 3px;
+}
+
+@media (max-width: 44rem) {
+  .eco-product .product-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.eco-product .plans {padding:1rem 1.25rem;border-left:4px solid #275ab0;background:#f0f4fa;color:#142b49;border-radius:0 .6rem .6rem 0}
+
+body.eco-product .wrap {width:min(1080px,calc(100% - 40px))}
+.eco-product .product-hero h1 {font-size:clamp(3rem,8vw,5.1rem);letter-spacing:-.06em;margin-bottom:.3rem}
+.eco-product .product-hero .intro {color:var(--ink);font-size:clamp(1.3rem,2.8vw,1.8rem);line-height:1.2;font-weight:620}
+.eco-product .eyebrow {letter-spacing:.11em;font-size:.78rem;font-weight:750;text-transform:uppercase}
+.eco-product .funds-example {background:linear-gradient(130deg,#162b61,#163db9);color:white;box-shadow:0 16px 34px #11245b24;border:0;font-variant-numeric:tabular-nums}
+.eco-product .funds-example h2 {color:#dfeaff;margin-bottom:1.5rem}
+.eco-product .funds-example dl div:last-child {align-items:baseline;border-color:#ffffff55}
+.eco-product .funds-example dl div:last-child dd {font-size:1.8rem}
+#film {display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:5%;margin:3.6rem auto;background:#edf2ff;padding:clamp(1rem,3vw,2rem);border-radius:1.2rem}
+#film h2 {margin-top:0;line-height:1.18}
+#film video {width:100%;max-height:30rem;background:#111d3d;border-radius:.8rem}
+.eco-product .product-copy {margin-inline:auto;overflow-wrap:anywhere}
+.eco-product .product-copy h2 {margin-top:2.25rem;line-height:1.25}
+.eco-product details {border-top:1px solid #c5d2e5;padding-block:1rem}
+.eco-product summary {cursor:pointer;color:#163da5;font-weight:650}
+@media(max-width:44rem){#film{display:block}#film video{margin-top:1rem}.eco-product .brand{font-size:18px}}
